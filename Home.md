@@ -1,14 +1,18 @@
-# Operating Systems
+# Operating Systems assignment
 
-This project is for adding some features originally not in xv6.
+This project is based on [xv6](https://pdos.csail.mit.edu/6.828/2018/xv6.html) of MIT
+
+Added some features originally not in xv6.
+
+<br>
 
 ## Project 01. Simple Unix Shell
 
 Implement shell program that operates below.
 
-User types command to the prompt.
-Shell creates a child process.
-Child process execute the command.
+- User types command to the prompt.
+- Shell creates a child process.
+- Child process execute the command.
 
 See More (Wiki)
 Branch for Project1
