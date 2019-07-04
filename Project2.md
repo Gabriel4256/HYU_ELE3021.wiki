@@ -16,12 +16,17 @@ timer interrupt가 발생하고 scheduler가 호출되면, 어떤 경우에도 s
 
 이 방식에 대해서는 뒤에서 자세히 설명하도록 하고, 우선 왜 이런 방식을 택했는지에 대한 이유를 설명하겠다.
 
+<br>
+
 ### Default Process path 조율 문제
 Default process들에게 각각 stride와 path 값을 주고 연산을 하려다 보니 문제가 발생했다.
 예를 들어, 다음과 같은 경우를 생각해보자.
 ##### stage1
 ![](https://lh3.googleusercontent.com/oWcctxpqisSkvGkCMlQ0lVAzZ2E2CKYmd9FCHErgnKCxOgDqAL4cZlzdgbq-dbxXcNp04He48YJd "figure2-1")
+
 default1~5의 path값은 모두 같았고, 스케줄러가 다음 실행될 프로세스로 default1을 선택했다.
+
+
 ##### stage2 
 ![](https://lh3.googleusercontent.com/0ft1uv-nQsDsuWJU-2EVadMWT-QcIuGrWR9dZNttb4zddnzRCWazlultO2rU9aVN0dK_cbCnLVmU "figure2-2")
 
