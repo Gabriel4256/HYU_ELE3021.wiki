@@ -236,4 +236,4 @@ racingtest의 결과는 race condition 때문에 예상대로 실행할 때마�
 scheduling 방식은 이번 milestone에서는 명확한 specification이 없어 기본 striding scheduler로 각각의 thread가 process인 것처럼 돌렸다.
 그렇기 때문에 basictest가 예시 결과와 좀 다르게 나온 것 같다.
 
-Scheduling에 관해서는 step2에서 마저 구현하도록 하겠다.
+Scheduling에 관해서는 [Milestone2](https://github.com/Gabriel4256/HYU_ELE3021/wiki/Project3-milestone2)에서 마저 구현하도록 하겠다.
