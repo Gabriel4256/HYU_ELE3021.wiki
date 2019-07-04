@@ -203,4 +203,4 @@ test_stride가 각각 요구한 만큼의 portion을 할당받고, MLFQ scheduli
 
 
 # Actual Implementation
-[Implementation details](https://hconnect.hanyang.ac.kr/2019_ELE3021_13095/2019_ELE3021_2015004675/wikis/mlfq-and-stride-scheduler-milestone2-implementation-documentation)
+[Implementation details](https://github.com/Gabriel4256/HYU_ELE3021/wiki/Project2-actual-implementation)
