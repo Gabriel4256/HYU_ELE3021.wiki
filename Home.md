@@ -14,8 +14,7 @@ Implement shell program that operates below.
 - Shell creates a child process.
 - Child process execute the command.
 
-See More (Wiki)
-Branch for Project1
+See More for Project1
 
 <br>
 
