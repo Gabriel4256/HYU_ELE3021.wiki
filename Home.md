@@ -43,7 +43,9 @@ Milestone 1: Expand the maximum size of a file.
 See More (Wiki)
 Branch for [Project4-1](https://github.com/Gabriel4256/HYU_ELE3021/wiki/Project4-milestone1)
 
-Milestone 2: Implement the pread, pwrite system call (Positional read & write).
+Milestone 2
+Let Modifications does not go directly to the disk, but be stored in buffer cache until cache becomes full.
+And implement sync call which write modifications in buffer cahce to actual disk.
 
 See More (Wiki)
 Branch for [Project4-2](https://github.com/Gabriel4256/HYU_ELE3021/wiki/Project4-milestone2)
